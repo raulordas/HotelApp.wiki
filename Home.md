@@ -6,3 +6,7 @@
 * Seleccionamos Fecha de Entrada y de Salida a través de los JDateChooser.
 Se controla que los campos no queden vacíos o que se seleccionen periodos incoherentes como fechas de salida anteriores a la fecha de entrada.
 
+* Escogemos una habitación. El sistema consulta en la base de datos las reservas existentes y discrimina las habitaciones ocupadas respecto a las que se encuentran disponibles. Muestra al usuario las opciones disponibles entre las habitaciones Dobles, indivudales o Suite. Del mismo modo, muestra el precio en temporada alta y temporada baja. Estos precios no serán necesariamente los definitivos, ya que el sistema evaluará las fechas elegidas posterioremente y mostrará el precio definitivo aplicando un coeficiente corrector que varía el precio no solo en función de la temporada sino de la ocupación del hotel en dicho periodo.
+La temporada alta se considera: Fines de Semana, Julio y Agosto.
+El coeficiente corrector aplicado para cada tipología de habitación encarece el precio o lo abarata en función de si la ocupación en dicho periodo sobrepasa el 60%.
+
